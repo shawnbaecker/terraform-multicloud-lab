@@ -2,6 +2,8 @@
 
 A personal infrastructure lab for building and validating Terraform patterns across Azure, AWS, and GCP — focused on identity, security baselines, and AI-ready cloud architecture.
 
+I'm a seasoned Azure Government Cloud Administrator supporting U.S. Army TRADOC operations. This lab represents my deliberate expansion beyond administration into infrastructure engineering — building cross-cloud fluency, IaC confidence, and AI-ready architecture patterns in a safe, cost-free environment. The patterns practiced here directly inform real-world enterprise Terraform migrations in secure government cloud environments.
+
 This lab runs entirely on free tier resources. Nothing deployed here touches production or government environments. It exists to build confidence, repeatability, and cross-cloud fluency in preparation for enterprise-scale Terraform migrations.
 
 > **My foundation is Azure. My trajectory is multi-cloud and AI-driven infrastructure.**
@@ -125,14 +127,6 @@ Region:           eastus
 | [VS Code](https://code.visualstudio.com/) | Editor with HashiCorp Terraform extension |
 | [Git](https://git-scm.com/) | Version control |
 | [Chocolatey](https://chocolatey.org/) | Windows package manager (used to install above tools) |
-
----
-
-## About This Lab
-
-I'm a seasoned Azure Government Cloud Administrator supporting U.S. Army TRADOC operations. This lab represents my deliberate expansion beyond administration into infrastructure engineering — building cross-cloud fluency, IaC confidence, and AI-ready architecture patterns in a safe, cost-free environment.
-
-The patterns practiced here directly inform real-world enterprise Terraform migrations in secure government cloud environments.
 
 ---
 
