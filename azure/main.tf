@@ -1,3 +1,16 @@
+# Register only the Azure Resource Providers this lab needs
+# Explicit registration — we register what we use, nothing more
+resource "azurerm_resource_provider_registration" "network" {
+  name = "Microsoft.Network"
+}
+
+resource "azurerm_resource_provider_registration" "storage" {
+  name = "Microsoft.Storage"
+}
+
+resource "azurerm_resource_provider_registration" "compute" {
+  name = "Microsoft.Compute"
+}
 
 # Resource Group
 resource "azurerm_resource_group" "core" {
